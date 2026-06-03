@@ -1,0 +1,12 @@
+{
+  "name": "gps-proxy-nhann",
+  "version": "1.0.0",
+  "description": "GPS Proxy Server - Quan ly xe tai NHANN",
+  "main": "proxy.js",
+  "scripts": {
+    "start": "node proxy.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
